@@ -1,5 +1,7 @@
 # Nonogram Solver
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 [![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
 [![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/backburner036-prog/nonogram-solver-20261203/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
 [![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/backburner036-prog/nonogram-solver-20261203/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
